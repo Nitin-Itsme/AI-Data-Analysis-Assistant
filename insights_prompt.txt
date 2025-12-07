@@ -1,0 +1,5 @@
+Generate actionable insights from the dataset.
+Instructions:
+- Identify cause-effect patterns.
+- Suggest performance drivers.
+- Highlight hidden correlations.
